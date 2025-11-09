@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDP Assignment - About</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+        }
+        nav {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #667eea;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background: #667eea;
+            color: white;
+        }
+        nav a.active {
+            background: #667eea;
+            color: white;
+        }
+        .content {
+            margin-top: 30px;
+        }
+        .about-section {
+            margin-bottom: 30px;
+        }
+        .about-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .about-section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .tech-item {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 3px solid #667eea;
+        }
+        .tech-item h3 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        .tech-item p {
+            color: #666;
+            font-size: 0.95em;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>About This Project</h1>
+            <p class="subtitle">Understanding DevOps Fundamentals</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <div class="about-section">
+                <h2>Project Overview</h2>
+                <p>
+                    This project is part of the Software Development Process (SDP) assignment that introduces
+                    foundational DevOps practices. The assignment focuses on two critical areas of modern
+                    software development: Version Control and Containerization.
+                </p>
+                <p>
+                    The goal is to gain hands-on experience with Git for version control, GitHub for
+                    collaboration, and Docker for creating portable, containerized applications. These
+                    skills are essential for any software developer working in modern development environments.
+                </p>
+            </div>
+
+            <div class="about-section">
+                <h2>Learning Objectives</h2>
+                <p>Through this assignment, you will learn to:</p>
+                <ul style="margin-left: 30px; margin-top: 10px;">
+                    <li>Initialize and manage Git repositories locally</li>
+                    <li>Understand and use essential Git commands (init, add, commit, branch, switch, etc.)</li>
+                    <li>Integrate local repositories with GitHub for remote collaboration</li>
+                    <li>Create custom Docker images from applications</li>
+                    <li>Push Docker images to Docker Hub</li>
+                    <li>Run and manage Docker containers</li>
+                    <li>Document technical processes with screenshots and explanations</li>
+                </ul>
+            </div>
+
+            <div class="about-section">
+                <h2>Technologies Used</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <h3>Git</h3>
+                        <p>Distributed version control system for tracking code changes</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>GitHub</h3>
+                        <p>Cloud-based hosting service for Git repositories</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>Docker</h3>
+                        <p>Platform for developing, shipping, and running applications in containers</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>Docker Hub</h3>
+                        <p>Cloud-based registry for storing and sharing Docker images</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>Assignment Structure</h2>
+                <p>
+                    <strong>Question 1 (10 marks):</strong> Focuses on Git and GitHub, including repository
+                    initialization, command demonstrations, and GitHub integration.
+                </p>
+                <p>
+                    <strong>Question 2 (10 marks):</strong> Covers Docker containerization, including image
+                    creation, Docker Hub deployment, and container execution.
+                </p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 SDP Assignment Project | Created for Educational Purposes</p>
+        </footer>
+    </div>
+</body>
+</html>
